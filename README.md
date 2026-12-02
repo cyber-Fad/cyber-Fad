@@ -8,7 +8,7 @@ My interests and practical experience span application security, web and network
 
 I enjoy understanding how applications and infrastructure work, investigating security weaknesses, assessing potential risks, and exploring practical ways to strengthen systems.
 
-My professional journey includes cybersecurity instruction, security engineering experience within the banking sector, and my current work in application security within the fintech industry.
+My professional journey includes cybersecurity instruction, security engineering experience within the banking sector, and application security within the fintech industry.
 
 ---
 
